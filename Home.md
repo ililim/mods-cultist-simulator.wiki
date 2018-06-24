@@ -1,1 +1,1 @@
-Welcome to the CultistSimulatorMods wiki!
+Welcome to the CultistSimulatorMods wiki.
